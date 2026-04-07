@@ -10,7 +10,7 @@ dependencies = [
     "mdit-py-plugins==0.4.2",
     "mdurl==0.1.2",
     "platformdirs==4.3.7",
-    "pygments==2.19.1",
+    "pygments==2.20.0",
     "rich==13.9.4",
     "textual==2.1.2",
     "typing-extensions==4.12.2",
